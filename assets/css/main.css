@@ -3249,6 +3249,9 @@ input, select, textarea {
 	ul.actions { -moz-flex-wrap: wrap; -webkit-flex-wrap: wrap; -ms-flex-wrap: wrap; flex-wrap: wrap; }
 	ul.actions li { margin-bottom: 0.8em; }
 	ul.actions li .button { max-width: 100%; }
+.guiding-question { font-size: 1.35em; line-height: 1.55; color: #2b2426; font-style: italic; border-left: solid 4px #9e2a3a; padding: 0.2em 0 0.2em 1.1em; margin: 0 0 1.6em 0; }
+@media screen and (max-width: 736px) { .guiding-question { font-size: 1.15em; } }
+header.major.no-rule:after { display: none; }
 	@media screen and (max-width: 480px) { ul.actions li .button.small { white-space: normal; height: auto; line-height: 1.4; padding-top: 0.6em; padding-bottom: 0.6em; } }
 	.pub-list li { overflow-wrap: anywhere; }
 	#header h3 br { display: inline !important; }
